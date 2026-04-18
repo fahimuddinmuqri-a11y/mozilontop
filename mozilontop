@@ -1,0 +1,53 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+   Name = "MOZIL HUB V4",
+   LoadingTitle = "Loading Mozil Hub...",
+   LoadingSubtitle = "by GitHub",
+   ConfigurationSaving = {
+      Enabled = false
+   }
+})
+
+local Tab = Window:CreateTab("Main", 4483362458)
+
+-- Butang Hijau: STEAL ROBUX
+Tab:CreateButton({
+   Name = "STEAL ROBUX",
+   Interact = 'Click',
+   Callback = function()
+       -- Warna hijau biasanya automatik atau boleh diatur dalam Theme Rayfield
+       Rayfield:Notify({
+          Title = "Status",
+          Content = "Searching for Robux...",
+          Duration = 3,
+          Image = 4483362458,
+       })
+   end,
+})
+
+-- Butang Biru: RICH SV HOP
+Tab:CreateButton({
+   Name = "RICH SV HOP",
+   Interact = 'Click',
+   Callback = function()
+       Rayfield:Notify({
+          Title = "Server Hop",
+          Content = "Finding rich servers...",
+          Duration = 3,
+          Image = 4483362458,
+       })
+   end,
+})
+
+-- Butang Merah: CLOSE
+Tab:CreateButton({
+   Name = "CLOSE",
+   Interact = 'Click',
+   Callback = function()
+       Rayfield:Destroy()
+   end,
+})
+
+-- Label Ungu/Pink di bawah
+Tab:CreateLabel("Only Steal 10 Servers Per A Day")
